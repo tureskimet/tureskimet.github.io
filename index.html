@@ -3,23 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hop Hop Solo</title>
+<title>Mangai Games</title>
+<meta name="description" content="Mangai Games makes cozy puzzle games for mobile. Our first game, Hop Hop Solo, is a hamster logic puzzle for Android.">
+<link rel="icon" href="assets/hophopsolo-icon.png">
 <style>
-  body { margin: 0; background: #fff6e6; color: #3a0d12; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 40px 20px; }
-  h1 { margin: 0 0 6px; font-size: 30px; }
-  a { color: #8f1d2c; }
+  :root { --bg: #fff6e6; --card: #ffffff; --ink: #3a0d12; --muted: #7a4a4f; --accent: #8f1d2c; --line: #f0dcc4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 28px 0 8px; }
+  .brand { font-size: 22px; font-weight: 800; letter-spacing: .3px; text-decoration: none; color: var(--ink); }
+  .hero { padding: 40px 0 24px; }
+  .hero h1 { margin: 0 0 10px; font-size: clamp(30px, 5vw, 44px); line-height: 1.15; }
+  .hero p { margin: 0; max-width: 620px; color: var(--muted); font-size: 18px; }
+  .hero .tr { margin-top: 6px; font-size: 16px; }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; margin: 28px 0; box-shadow: 0 6px 24px rgba(58, 13, 18, .06); }
+  .game > img { display: block; width: 100%; height: auto; }
+  .game-body { padding: 22px 24px 26px; }
+  .game-head { display: flex; gap: 16px; align-items: center; }
+  .game-head img { width: 72px; height: 72px; border-radius: 16px; }
+  .game-head h2 { margin: 0; font-size: 26px; }
+  .badge { display: inline-block; margin-top: 4px; padding: 2px 10px; border-radius: 999px; background: #fbe7cf; color: var(--accent); font-size: 13px; font-weight: 600; }
+  .game-body p { margin: 14px 0 0; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+  .shots img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 18px; font-weight: 600; }
+  section.about { padding: 8px 0 24px; }
+  section.about h2 { font-size: 22px; margin: 0 0 6px; }
+  footer { border-top: 1px solid var(--line); padding: 22px 0 40px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 560px) { .shots { grid-template-columns: repeat(2, 1fr); } .shots img:nth-child(3) { display: none; } }
 </style>
 </head>
 <body>
-<main>
-  <h1>Hop Hop Solo</h1>
-  <p>A cozy hamster logic puzzle for Android. Hop hamsters over each other and leave just one.</p>
-  <ul>
-    <li><a href="hophopsolo/privacy.html">Privacy policy / Gizlilik politikası</a></li>
-    <li>Developer / Geliştirici: Mangai Games</li>
-    <li>Contact / İletişim: <a href="mailto:tureskimet@gmail.com">tureskimet@gmail.com</a></li>
-  </ul>
-</main>
+<div class="wrap">
+  <header><a class="brand" href="./">Mangai Games</a></header>
+
+  <section class="hero">
+    <h1>Cozy puzzle games for your pocket.</h1>
+    <p>We make small, friendly mobile games that are easy to start and fun to master.</p>
+    <p class="tr">Cebinizde sevimli bulmaca oyunları: kolay başlayan, ustalaştıkça keyiflenen küçük mobil oyunlar yapıyoruz.</p>
+  </section>
+
+  <article class="game" id="hophopsolo">
+    <img src="assets/hophopsolo-feature.jpg" width="1024" height="500" alt="Hop Hop Solo: chubby hamsters in a forest">
+    <div class="game-body">
+      <div class="game-head">
+        <img src="assets/hophopsolo-icon.png" width="72" height="72" alt="Hop Hop Solo icon">
+        <div>
+          <h2>Hop Hop Solo</h2>
+          <span class="badge">Coming soon to Google Play · Yakında Google Play'de</span>
+        </div>
+      </div>
+      <p>Hop hamsters over each other and leave just one! A cozy forest logic puzzle with 140 hand-made levels, daily puzzles and gentle hints.</p>
+      <p lang="tr">Hamsterleri birbirinin üstünden zıplat, tek hamster bırak! 140 elle hazırlanmış bölüm, günlük bulmacalar ve nazik ipuçlarıyla sevimli bir orman bulmacası.</p>
+      <div class="shots">
+        <img src="assets/hophopsolo-01-jumped-surprised.jpg" width="540" height="1080" loading="lazy" alt="A hamster hops over another">
+        <img src="assets/hophopsolo-03-level121-dual.jpg" width="540" height="1080" loading="lazy" alt="A later level with two goals">
+        <img src="assets/hophopsolo-04-win.jpg" width="540" height="1080" loading="lazy" alt="Level complete screen with stars">
+      </div>
+      <div class="links">
+        <a href="hophopsolo/privacy.html">Privacy policy / Gizlilik politikası</a>
+      </div>
+    </div>
+  </article>
+
+  <section class="about">
+    <h2>Contact / İletişim</h2>
+    <p>Questions, feedback or support: <a href="mailto:tureskimet@gmail.com">tureskimet@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 Mangai Games</footer>
+</div>
 </body>
 </html>
